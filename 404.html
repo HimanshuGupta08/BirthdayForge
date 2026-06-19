@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>BirthdayForge</title>
+  <script>
+    // GitHub Pages SPA redirect trick
+    // Preserve the hash when redirecting
+    const hash = window.location.hash;
+    const path = window.location.pathname;
+    window.location.replace(
+      window.location.origin + 
+      (path.includes('github.io') ? path.split('/').slice(0,2).join('/') : '') + 
+      '/index.html' + hash
+    );
+  </script>
+</head>
+<body>
+  <p>Redirecting to BirthdayForge...</p>
+</body>
+</html>

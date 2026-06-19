@@ -1,0 +1,163 @@
+/* ═══════════════════════════════════════════
+   BIRTHDAYFORGE — 12 Card Theme Styles
+═══════════════════════════════════════════ */
+
+/* ── 1. ELEGANT FLORAL ── */
+.theme-floral {
+  background: linear-gradient(160deg, #fff0f5 0%, #ffd6e8 40%, #f9c0cc 100%);
+  color: #4a1530;
+}
+.theme-floral .card-name { color: #7d1b3e; }
+.theme-floral .card-divider { background: #e8789a; }
+.theme-floral .card-message { color: #6b2040; }
+.theme-floral .card-custom-note { color: #8b2a50; }
+.theme-floral .card-to, .theme-floral .card-from { color: #9b3060; }
+
+/* ── 2. STARRY NIGHT ── */
+.theme-starry {
+  background: linear-gradient(160deg, #0d0d2b 0%, #1a1a4e 40%, #2d1b69 100%);
+  color: #e8e0ff;
+}
+.theme-starry .card-name {
+  background: linear-gradient(135deg, #c8b4ff, #89c4ff);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+}
+.theme-starry .card-divider { background: linear-gradient(90deg, #c8b4ff, #89c4ff); }
+.theme-starry .card-message { color: #c0b8ff; }
+.theme-starry .card-custom-note { color: #d4c8ff; }
+.theme-starry .card-to, .theme-starry .card-from { color: #9080cc; }
+
+/* ── 3. GOLDEN LUXURY ── */
+.theme-gold {
+  background: linear-gradient(160deg, #1a1200 0%, #2d2000 40%, #3d2d00 100%);
+  color: #f5e6b0;
+}
+.theme-gold .card-name {
+  background: linear-gradient(135deg, #ffd700, #ffb300, #ff8c00);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+}
+.theme-gold .card-divider { background: linear-gradient(90deg, #ffd700, #ff8c00); }
+.theme-gold .card-message { color: #e8d080; }
+.theme-gold .card-custom-note { color: #f0d898; }
+.theme-gold .card-to, .theme-gold .card-from { color: #a08840; }
+
+/* ── 4. RETRO 80s ── */
+.theme-retro {
+  background: linear-gradient(160deg, #1a0533 0%, #2d0a52 30%, #1a1f6e 70%, #0a3380 100%);
+  color: #fff;
+}
+.theme-retro .card-name {
+  background: linear-gradient(135deg, #ff71ce, #01cdfe, #05ffa1);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+  text-shadow: none;
+}
+.theme-retro .card-divider { background: linear-gradient(90deg, #ff71ce, #01cdfe); }
+.theme-retro .card-message { color: #c8c0ff; }
+.theme-retro .card-custom-note { color: #ff71ce; }
+.theme-retro .card-to, .theme-retro .card-from { color: #7a6fa8; }
+
+/* ── 5. TROPICAL SUMMER ── */
+.theme-tropical {
+  background: linear-gradient(160deg, #00c9ff 0%, #0099cc 30%, #006688 60%, #004455 100%);
+  color: #fff;
+}
+.theme-tropical .card-name {
+  background: linear-gradient(135deg, #fffb8a, #ffdf00);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+}
+.theme-tropical .card-divider { background: #fffb8a; }
+.theme-tropical .card-message { color: #c0f0ff; }
+.theme-tropical .card-custom-note { color: #e8f8ff; }
+.theme-tropical .card-to, .theme-tropical .card-from { color: #70c8e0; }
+
+/* ── 6. CONFETTI PARTY ── */
+.theme-confetti {
+  background: linear-gradient(160deg, #ff6b6b 0%, #ffd93d 25%, #6bcb77 50%, #4d96ff 75%, #c77dff 100%);
+  color: #fff;
+}
+.theme-confetti .card-name { color: #fff; text-shadow: 2px 2px 0 rgba(0,0,0,0.2); }
+.theme-confetti .card-divider { background: #fff; opacity: 0.8; }
+.theme-confetti .card-message { color: rgba(255,255,255,0.95); }
+.theme-confetti .card-custom-note { color: #fff; }
+.theme-confetti .card-to, .theme-confetti .card-from { color: rgba(255,255,255,0.8); }
+
+/* ── 7. FOREST ENCHANTED ── */
+.theme-forest {
+  background: linear-gradient(160deg, #0a2010 0%, #1a3820 40%, #0d2800 100%);
+  color: #c8f0c0;
+}
+.theme-forest .card-name {
+  background: linear-gradient(135deg, #80ff80, #00e680);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+}
+.theme-forest .card-divider { background: #4ade80; }
+.theme-forest .card-message { color: #a0d890; }
+.theme-forest .card-custom-note { color: #b8e8a8; }
+.theme-forest .card-to, .theme-forest .card-from { color: #608860; }
+
+/* ── 8. OCEAN DEPTHS ── */
+.theme-ocean {
+  background: linear-gradient(160deg, #001428 0%, #002444 40%, #001e38 100%);
+  color: #b0e8ff;
+}
+.theme-ocean .card-name {
+  background: linear-gradient(135deg, #40e0ff, #00bfff);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+}
+.theme-ocean .card-divider { background: linear-gradient(90deg, #40e0ff, #007fff); }
+.theme-ocean .card-message { color: #88c8e8; }
+.theme-ocean .card-custom-note { color: #a8d8f0; }
+.theme-ocean .card-to, .theme-ocean .card-from { color: #4888aa; }
+
+/* ── 9. SUNSET GRADIENT ── */
+.theme-sunset {
+  background: linear-gradient(160deg, #1a0028 0%, #3d0040 20%, #8b1a00 50%, #cc4a00 75%, #ff8c00 100%);
+  color: #ffe8d0;
+}
+.theme-sunset .card-name {
+  background: linear-gradient(135deg, #ffcc70, #ff6633);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+}
+.theme-sunset .card-divider { background: linear-gradient(90deg, #ff8c00, #ff3377); }
+.theme-sunset .card-message { color: #f0c090; }
+.theme-sunset .card-custom-note { color: #ffd8a8; }
+.theme-sunset .card-to, .theme-sunset .card-from { color: #a05030; }
+
+/* ── 10. MINIMALIST INK ── */
+.theme-minimal {
+  background: linear-gradient(160deg, #f8f6f2 0%, #f0ece4 100%);
+  color: #1a1a1a;
+}
+.theme-minimal .card-name { color: #0a0a0a; }
+.theme-minimal .card-divider { background: #1a1a1a; }
+.theme-minimal .card-message { color: #4a4a4a; }
+.theme-minimal .card-custom-note { color: #3a3a3a; }
+.theme-minimal .card-to, .theme-minimal .card-from { color: #888; }
+
+/* ── 11. AURORA BOREALIS ── */
+.theme-aurora {
+  background: linear-gradient(160deg, #001a1a 0%, #002d2d 30%, #001a40 60%, #1a0030 100%);
+  color: #c8fff8;
+}
+.theme-aurora .card-name {
+  background: linear-gradient(135deg, #00ffcc, #00e8ff, #80ffcc);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+}
+.theme-aurora .card-divider { background: linear-gradient(90deg, #00ffcc, #00e8ff); }
+.theme-aurora .card-message { color: #80e8d8; }
+.theme-aurora .card-custom-note { color: #a8f8e8; }
+.theme-aurora .card-to, .theme-aurora .card-from { color: #408880; }
+
+/* ── 12. CHERRY BLOSSOM ── */
+.theme-cherry {
+  background: linear-gradient(160deg, #fff5f8 0%, #ffe0ea 40%, #ffc8de 100%);
+  color: #3d0a20;
+}
+.theme-cherry .card-name {
+  background: linear-gradient(135deg, #d63375, #ff6ba8);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+}
+.theme-cherry .card-divider { background: linear-gradient(90deg, #d63375, #ff6ba8); }
+.theme-cherry .card-message { color: #6d2a40; }
+.theme-cherry .card-custom-note { color: #7d3048; }
+.theme-cherry .card-to, .theme-cherry .card-from { color: #aa5070; }
